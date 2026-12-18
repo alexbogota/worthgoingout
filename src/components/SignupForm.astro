@@ -9,7 +9,8 @@ const topics = [
   ['aurora', 'Northern lights'],
   ['stargazing', 'Stargazing'],
 ];
-const uid = `su-${Math.random().toString(36).slice(2, 8)}`;
+// Fixed on purpose (one form per page): a random id changed every page on every build, so IndexNow resent them all daily.
+const uid = 'su';
 ---
 <section class="signup" aria-labelledby={`${uid}-h`}>
   <h2 id={`${uid}-h`}>Get a note when it is worth going out</h2>

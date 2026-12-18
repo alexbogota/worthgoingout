@@ -16,7 +16,7 @@ for (const p of pages) {
   const url = `https://${HOST}/${p.slice(5).replace(/index\.html$/, '')}`;
   if (!sitemapUrls.has(url)) continue; // only pages we want indexed
   // Ignore the parts that change every day without new content (day counts, build dates).
-  const html = readFileSync(p, 'utf8').replace(/<strong id="days">\d+<\/strong>/g, '').replace(/\d+ days to go/g, '');
+  const html = readFileSync(p, 'utf8').replace(/<strong id="days"[^>]*>\d+<\/strong>/g, '').replace(/\d+ days to go/g, '');
   hashes[url] = createHash('sha1').update(html).digest('hex');
 }
 const store = '.indexnow/hashes-v2.json'; // v2: the first send was refused, so start again
