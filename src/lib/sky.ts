@@ -11,7 +11,7 @@ export const RULE = { goMinRate: 20, goMaxMoon: 35, skipBelowRate: 10, skipMoonF
 
 export interface Shower {
   slug: string; name: string; start: string; end: string; night: [string, string];
-  zhr: number; moonPercent: number; imoMoonPercent: number;
+  zhr: number; moonPercent: number; imoMoonPercent: number | null;
   verdict: Verdict; why: string; waxing: boolean;
 }
 

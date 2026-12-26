@@ -55,7 +55,8 @@ const moons = nextMoon().filter((p) => p.phase === 'New Moon' || p.phase === 'Fu
       <h2>Sources</h2>
       <ul class="sources">
         <li>International Meteor Organization, <a href="https://www.imo.net/resources/calendar/">Meteor Shower Calendar</a>: peak nights, activity periods and rates, read 24 October 2026.</li>
-        <li>Moon light calculated by us: {calendar.method}. For every shower on the list it agrees with the IMO's own Moon figure to within 1 percentage point.</li>
+        <li>Quadrantids: the peak night follows the <a href="https://www.imo.net/files/meteor-shower/cal2027.pdf">IMO 2027 calendar (PDF)</a>, which puts the maximum at 03:25 UTC on 4 January. The <a href="https://www.amsmeteors.org/calendar/">American Meteor Society</a> gives the same night. Corrected on 26 December 2026: this page listed the night before.</li>
+        <li>Moon light calculated by us: {calendar.method}. For every shower on the list except the Quadrantids, whose night we corrected, we compared it with the IMO's own Moon figure: they agree to within 1 percentage point.</li>
       </ul>
     </div>
   </div>
